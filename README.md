@@ -49,6 +49,16 @@ mvn clean javafx:run
 ## Main Class
 
 `com.racinggame.Main`
+## Screenshots
+
+### Vehicle Selection
+![Vehicle Selection](screenshots/vehicle-selection.png)
+
+### Race Screen
+![Race Screen](screenshots/race-screen.png)
+
+### Winner Screen
+![Winner Screen](screenshots/winner-screen.png)
 
 ## Author
 
