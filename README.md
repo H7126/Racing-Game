@@ -22,8 +22,8 @@ Racing Game is a Java desktop application featuring vehicle selection, racing ga
 
 ## Technologies Used
 
-- Java
-- JavaFX
+- Java 21
+- JavaFX 21.0.2
 - Maven
 - Object-Oriented Programming (OOP)
 
@@ -31,12 +31,24 @@ Racing Game is a Java desktop application featuring vehicle selection, racing ga
 
 The project is organized into separate classes for game screens, vehicles, players, tracks, checkpoints, and track objects.
 
+## Requirements
+
+- JDK 21
+- Maven
+
 ## How to Run
 
-1. Clone or download the repository.
-2. Open the project in a Java IDE.
-3. Make sure Maven dependencies are loaded.
-4. Run the main game class.
+1. Clone the repository.
+2. Open the project folder in a terminal.
+3. Run the following command:
+
+```bash
+mvn clean javafx:run
+```
+
+## Main Class
+
+`com.racinggame.Main`
 
 ## Author
 
